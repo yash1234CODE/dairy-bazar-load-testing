@@ -1,0 +1,9 @@
+*.jtl
+*.log
+report_*/
+hs_err_pid*.log
+replay_pid*.log
+target/
+.classpath
+.project
+.settings/
